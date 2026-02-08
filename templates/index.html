@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Customer Support</h2>
+            <button id="resetBtn" class="reset-btn">Reset Chat</button>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    Hello! I'm your virtual assistant. How can I help you today?
+                </div>
+            </div>
+        </div>
+        
+        <div class="quick-actions" id="quickActions">
+            <button class="quick-btn" data-query="How do I reset my password?">Reset Password</button>
+            <button class="quick-btn" data-query="What payment methods do you accept?">Payment Methods</button>
+            <button class="quick-btn" data-query="How can I get a refund?">Refund Policy</button>
+            <button class="quick-btn" data-query="Talk to a human agent">Human Support</button>
+        </div>
+        
+        <div class="chat-input-container">
+            <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off">
+            <button id="sendBtn">Send</button>
+        </div>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>

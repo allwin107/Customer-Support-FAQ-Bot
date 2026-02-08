@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal - FAQ Bot</title>
+    <link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1>FAQ Bot Admin Portal</h1>
+            <nav>
+                <a href="/">Chat Interface</a>
+            </nav>
+        </header>
+        
+        <div class="admin-content">
+            <section class="analytics-section">
+                <h2>Analytics Dashboard</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Queries</h3>
+                        <p class="stat-value" id="totalQueries">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Resolved</h3>
+                        <p class="stat-value" id="resolvedQueries">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Escalations</h3>
+                        <p class="stat-value" id="escalations">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Automation Rate</h3>
+                        <p class="stat-value" id="automationRate">0%</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Active Sessions</h3>
+                        <p class="stat-value" id="activeSessions">0</p>
+                    </div>
+                </div>
+                
+                <div class="intents-section">
+                    <h3>Top Intents</h3>
+                    <div id="intentsList"></div>
+                </div>
+            </section>
+            
+            <section class="categories-section">
+                <h2>Knowledge Base Categories</h2>
+                <div id="categoriesList"></div>
+            </section>
+        </div>
+    </div>
+    
+    <script src="/static/admin.js"></script>
+</body>
+</html>
